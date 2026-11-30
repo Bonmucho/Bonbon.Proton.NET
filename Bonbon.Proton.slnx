@@ -1,2 +1,5 @@
 <Solution>
+  <Project Path="Bonbon.Proton.Drive.Tests/Bonbon.Proton.Drive.Tests.csproj" />
+  <Project Path="Bonbon.Proton.Drive/Bonbon.Proton.Drive.csproj" />
+  <Project Path="Bonbon.Proton/Bonbon.Proton.csproj" />
 </Solution>
